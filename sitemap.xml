@@ -1,0 +1,1572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TikTok Money Calculator — How Much Does TikTok Pay Per 1000 Views Calculator (USA)</title>
+  <meta name="description" content="Use our free TikTok money calculator to estimate your Creator Rewards Program payouts. Accurate how much does TikTok pay per 1000 views calculator for USA, UK, Canada, and Australia by niche and RPM.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://example.com/tiktok-money-calculator">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/tiktok-money-calculator">
+  <meta property="og:title" content="TikTok Money Calculator — Estimate Creator Rewards RPM & Payouts">
+  <meta property="og:description" content="Calculate how much TikTok pays per 1,000 qualified views in the USA, UK, Canada, and Australia. Real-time RPM and monthly income projections by niche.">
+  <meta property="og:site_name" content="CreatorPay Metrics">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TikTok Money Calculator — USA & Tier-1 RPM Estimator">
+  <meta name="twitter:description" content="Check how much TikTok pays per 1000 views in the USA and Tier-1 markets with live RPM adjustments by niche.">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23161823'/%3E%3Cpath d='M36 16v21.5a7.5 7.5 0 1 1-5.5-7.2V25a13 13 0 1 0 11 12.8V26.4c2.8 2 6.1 3.1 9.5 3.1V24c-4.8 0-8.8-3.5-9.5-8H36z' fill='%2325F4EE' transform='translate(-2,-1.5)'/%3E%3Cpath d='M36 16v21.5a7.5 7.5 0 1 1-5.5-7.2V25a13 13 0 1 0 11 12.8V26.4c2.8 2 6.1 3.1 9.5 3.1V24c-4.8 0-8.8-3.5-9.5-8H36z' fill='%23FE2C55' transform='translate(2,1.5)'/%3E%3Cpath d='M36 16v21.5a7.5 7.5 0 1 1-5.5-7.2V25a13 13 0 1 0 11 12.8V26.4c2.8 2 6.1 3.1 9.5 3.1V24c-4.8 0-8.8-3.5-9.5-8H36z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+
+  <!-- Structured Data: WebApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "TikTok Money Calculator",
+    "alternateName": "How Much Does TikTok Pay Per 1000 Views Calculator USA",
+    "url": "https://example.com/tiktok-money-calculator",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "All",
+    "browserRequirements": "Requires JavaScript",
+    "description": "An interactive TikTok earnings calculator that estimates Creator Rewards Program payouts based on qualified video views, audience country (USA, UK, Canada, Australia, Global), and content niche.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <!-- Structured Data: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How much does TikTok pay per 1,000 views in the USA?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Under the TikTok Creator Rewards Program, US creators typically earn between $0.40 and $1.15 per 1,000 qualified views. High-value niches such as personal finance, business, and software can occasionally exceed $1.50 RPM, while broad comedy or viral clips often sit closer to $0.35 to $0.60."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What counts as a qualified view on TikTok?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A qualified view is a unique, organic view from the For You feed where the viewer watches your original video (which must be over 60 seconds long) for at least 5 seconds. Views from paid promotions, your profile grid, repeat loops, or accounts flagged as bots do not earn RPM payouts."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does TikTok pay for 1 million views?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For 1 million qualified views from a primarily US audience, a creator in the Creator Rewards Program typically makes between $400 and $1,150, with most lifestyle and educational accounts averaging around $750. Keep in mind that not every total view on a video qualifies—usually 50% to 75% of total views meet the 5-second For You feed requirement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why is my TikTok RPM lower than the US average?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The most common cause of a low RPM is audience geography. Even if you live in the United States, if 60% of your viewers are located in lower ad-spend regions, your blended RPM will drop. Short average watch time, low completion rates, and recycled clips also reduce your effective payout rate."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need 10,000 followers to make money with TikTok views?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. To join the TikTok Creator Rewards Program and earn RPM from views, you must be at least 18 years old, live in an eligible country (such as the US or UK), have at least 10,000 followers, and accumulate at least 100,000 video views in the past 30 days."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-page: #F8F9FB;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #F1F3F6;
+      --text-primary: #161823;
+      --text-secondary: #4E5261;
+      --text-muted: #6E7385;
+      --border: #E2E5EC;
+      --border-strong: #CBD0DC;
+      --accent-red: #FE2C55;
+      --accent-red-dark: #D91E44;
+      --accent-cyan: #25F4EE;
+      --accent-cyan-deep: #0B8B87;
+      --shadow-sm: 0 1px 3px rgba(22, 24, 35, 0.06);
+      --shadow-md: 0 8px 24px rgba(22, 24, 35, 0.07);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent-red-dark);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--text-primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .brand-mark::before {
+      content: "";
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent-cyan);
+      left: 5px;
+      top: 9px;
+      opacity: 0.9;
+    }
+
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent-red);
+      right: 5px;
+      top: 9px;
+      mix-blend-mode: screen;
+    }
+
+    .nav-links {
+      display: none;
+      gap: 24px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .nav-links a {
+      color: var(--text-secondary);
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 44px 0 28px;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-red);
+      box-shadow: 0 0 0 3px rgba(254, 44, 85, 0.16);
+    }
+
+    .hero h1 {
+      margin: 0 auto 14px;
+      max-width: 780px;
+      font-size: clamp(1.85rem, 4.2vw, 2.85rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      font-weight: 850;
+      color: var(--text-primary);
+    }
+
+    .hero-subtitle {
+      margin: 0 auto;
+      max-width: 680px;
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+    }
+
+    /* Calculator Card */
+    .calc-section {
+      padding: 8px 0 48px;
+    }
+
+    .calc-shell {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .calc-inputs {
+      padding: 26px 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .calc-outputs {
+      padding: 26px 22px;
+      background: linear-gradient(180deg, #FCFDFE 0%, #F5F7FA 100%);
+    }
+
+    .panel-title {
+      margin: 0 0 18px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .field-group {
+      margin-bottom: 22px;
+    }
+
+    .field-group:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .field-label-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    label {
+      font-size: 0.92rem;
+      font-weight: 650;
+      color: var(--text-primary);
+    }
+
+    .field-hint {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .input-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    input[type="number"],
+    select {
+      width: 100%;
+      height: 46px;
+      padding: 0 14px;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    input[type="number"]:focus,
+    select:focus {
+      outline: none;
+      border-color: var(--accent-red);
+      box-shadow: 0 0 0 3px rgba(254, 44, 85, 0.14);
+    }
+
+    .slider-wrap {
+      margin-top: 14px;
+    }
+
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--border);
+      outline: none;
+      cursor: pointer;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--text-primary);
+      border: 3px solid var(--bg-card);
+      box-shadow: 0 2px 6px rgba(22, 24, 35, 0.3);
+      transition: transform 0.12s ease, background-color 0.12s ease;
+    }
+
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.08);
+      background: var(--accent-red);
+    }
+
+    input[type="range"]::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--text-primary);
+      border: 3px solid var(--bg-card);
+      box-shadow: 0 2px 6px rgba(22, 24, 35, 0.3);
+      transition: transform 0.12s ease, background-color 0.12s ease;
+    }
+
+    .slider-ticks {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 6px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .quick-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .preset-btn {
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .preset-btn:hover,
+    .preset-btn.active {
+      background: var(--text-primary);
+      border-color: var(--text-primary);
+      color: #FFFFFF;
+    }
+
+    .select-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .calc-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 42px;
+      padding: 0 18px;
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 650;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--text-primary);
+      color: #FFFFFF;
+      border: 1px solid var(--text-primary);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+    }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      color: var(--text-primary);
+      border-color: var(--text-primary);
+    }
+
+    /* Output Cards */
+    .hero-result {
+      background: var(--text-primary);
+      color: #FFFFFF;
+      border-radius: var(--radius-md);
+      padding: 22px;
+      margin-bottom: 16px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-result::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-cyan) 0%, var(--accent-red) 100%);
+    }
+
+    .result-kicker {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #B8BDCE;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .result-main-value {
+      font-size: clamp(1.85rem, 4vw, 2.5rem);
+      font-weight: 850;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 14px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .range-pills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .range-pill span {
+      display: block;
+      font-size: 0.75rem;
+      color: #A4AAC0;
+      margin-bottom: 2px;
+    }
+
+    .range-pill strong {
+      font-size: 0.98rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: #FFFFFF;
+    }
+
+    .range-pill.avg strong {
+      color: var(--accent-cyan);
+    }
+
+    .metric-cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .metric-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+    }
+
+    .metric-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .metric-label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .rpm-badge {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(37, 244, 238, 0.18);
+      color: var(--accent-cyan-deep);
+    }
+
+    .rpm-display {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 4px;
+    }
+
+    .rpm-subtext {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .monthly-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .monthly-item {
+      background: var(--bg-subtle);
+      border-radius: var(--radius-sm);
+      padding: 10px;
+      text-align: center;
+    }
+
+    .monthly-item span {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .monthly-item strong {
+      display: block;
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .calc-note {
+      margin: 14px 0 0;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Editorial Content Sections */
+    .content-section {
+      padding: 36px 0;
+    }
+
+    .content-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 30px 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .content-section h2 {
+      margin: 0 0 14px;
+      font-size: clamp(1.4rem, 2.6vw, 1.85rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .content-section h3 {
+      margin: 26px 0 10px;
+      font-size: 1.15rem;
+      line-height: 1.3;
+      color: var(--text-primary);
+    }
+
+    .content-section p {
+      margin: 0 0 16px;
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    .content-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .factor-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 22px;
+    }
+
+    .factor-box {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .factor-box h3 {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+    }
+
+    .factor-box p {
+      margin: 0;
+      font-size: 0.92rem;
+    }
+
+    /* Comparison Table */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin-top: 18px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 600px;
+      text-align: left;
+      font-size: 0.92rem;
+    }
+
+    thead th {
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      font-weight: 700;
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    tbody td {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:hover {
+      background: #FAFBFD;
+    }
+
+    .country-cell {
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .rpm-highlight {
+      font-weight: 700;
+      color: var(--accent-cyan-deep);
+    }
+
+    /* Actionable Tips List */
+    .tips-list {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .tips-list li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 16px;
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+
+    .tip-num {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--text-primary);
+      color: #FFFFFF;
+      font-size: 0.82rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+
+    .tip-body strong {
+      display: block;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+      font-size: 0.98rem;
+    }
+
+    .tip-body p {
+      margin: 0;
+      font-size: 0.92rem;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    details {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: border-color 0.15s ease;
+    }
+
+    details[open] {
+      border-color: var(--border-strong);
+      background: var(--bg-card);
+    }
+
+    summary {
+      list-style: none;
+      padding: 16px 20px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--text-primary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--accent-red);
+      line-height: 1;
+      transition: transform 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    .faq-answer {
+      padding: 0 20px 18px;
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+    }
+
+    /* Footer */
+    .site-footer {
+      margin-top: 32px;
+      background: var(--bg-card);
+      border-top: 1px solid var(--border);
+      padding: 32px 0 40px;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .disclaimer {
+      margin: 0;
+      max-width: 860px;
+      line-height: 1.6;
+    }
+
+    .copyright {
+      margin: 0;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 640px) {
+      .select-row {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .factor-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .content-card {
+        padding: 36px 36px;
+      }
+    }
+
+    @media (min-width: 860px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .calc-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+      }
+
+      .calc-inputs {
+        padding: 34px 32px;
+        border-bottom: none;
+        border-right: 1px solid var(--border);
+      }
+
+      .calc-outputs {
+        padding: 34px 32px;
+      }
+
+      .tips-list {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="CreatorPay Metrics Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>CreatorPay Metrics</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#calculator">Calculator</a>
+        <a href="#usa-payouts">USA Payouts</a>
+        <a href="#rpm-table">RPM Rates</a>
+        <a href="#increase-rpm">Boost RPM</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          Updated for TikTok Creator Rewards Program RPMs
+        </div>
+        <h1>TikTok Money Calculator</h1>
+        <p class="hero-subtitle">
+          Estimate your real Creator Rewards payouts based on qualified views, audience country, and content niche. Built as a practical <strong>how much does TikTok pay per 1000 views calculator for USA</strong> and Tier-1 creators.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Calculator -->
+    <section id="calculator" class="calc-section" aria-label="TikTok Earnings Calculator">
+      <div class="container">
+        <div class="calc-shell">
+          <div class="calc-grid">
+            <!-- Left Panel: Inputs -->
+            <div class="calc-inputs">
+              <div class="panel-title">
+                <span>1. Configure Video Metrics</span>
+                <span class="field-hint">Real-time estimate</span>
+              </div>
+
+              <div class="field-group">
+                <div class="field-label-row">
+                  <label for="viewsInput">Qualified Video Views</label>
+                  <span class="field-hint" id="viewsFormatted">100,000 views</span>
+                </div>
+                <div class="input-wrap">
+                  <input
+                    type="number"
+                    id="viewsInput"
+                    min="1000"
+                    max="100000000"
+                    step="1000"
+                    value="100000"
+                    inputmode="numeric"
+                    aria-describedby="viewsHelp"
+                  >
+                </div>
+
+                <div class="slider-wrap">
+                  <input
+                    type="range"
+                    id="viewsSlider"
+                    min="0"
+                    max="1000"
+                    value="500"
+                    aria-label="Adjust qualified video views"
+                  >
+                  <div class="slider-ticks" aria-hidden="true">
+                    <span>1K</span>
+                    <span>10K</span>
+                    <span>100K</span>
+                    <span>1M</span>
+                    <span>10M</span>
+                  </div>
+                </div>
+
+                <div class="quick-presets" aria-label="Quick view count presets">
+                  <button type="button" class="preset-btn" data-views="10000">10K</button>
+                  <button type="button" class="preset-btn active" data-views="100000">100K</button>
+                  <button type="button" class="preset-btn" data-views="500000">500K</button>
+                  <button type="button" class="preset-btn" data-views="1000000">1M</button>
+                  <button type="button" class="preset-btn" data-views="5000000">5M</button>
+                </div>
+                <span id="viewsHelp" class="field-hint" style="display:block; margin-top:8px;">
+                  Enter qualified views (60s+ original videos watched 5+ seconds from the For You feed).
+                </span>
+              </div>
+
+              <div class="select-row">
+                <div class="field-group">
+                  <div class="field-label-row">
+                    <label for="countrySelect">Audience Country / Region</label>
+                  </div>
+                  <select id="countrySelect">
+                    <option value="usa" selected>United States (USA)</option>
+                    <option value="uk">United Kingdom (UK)</option>
+                    <option value="canada">Canada</option>
+                    <option value="australia">Australia</option>
+                    <option value="tier1">Tier-1 Average (US/UK/CA/AU)</option>
+                    <option value="global">Global Mixed Audience</option>
+                  </select>
+                </div>
+
+                <div class="field-group">
+                  <div class="field-label-row">
+                    <label for="nicheSelect">Content Niche</label>
+                  </div>
+                  <select id="nicheSelect">
+                    <option value="lifestyle" selected>Lifestyle / General</option>
+                    <option value="finance">Finance / Business</option>
+                    <option value="tech">Tech / Software</option>
+                    <option value="entertainment">Entertainment / Comedy</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="calc-actions">
+                <button type="button" id="copyBtn" class="btn btn-primary">Copy Estimate</button>
+                <button type="button" id="resetBtn" class="btn btn-secondary">Reset</button>
+              </div>
+            </div>
+
+            <!-- Right Panel: Live Outputs -->
+            <div class="calc-outputs" aria-live="polite">
+              <div class="panel-title">
+                <span>2. Estimated Payouts (USD)</span>
+                <span class="field-hint" id="activeContext">USA &middot; Lifestyle</span>
+              </div>
+
+              <div class="hero-result">
+                <div class="result-kicker">Estimated Video Earnings Range</div>
+                <div class="result-main-value" id="earningsRange">$40.00 – $115.00</div>
+                <div class="range-pills">
+                  <div class="range-pill">
+                    <span>Low</span>
+                    <strong id="earningsLow">$40.00</strong>
+                  </div>
+                  <div class="range-pill avg">
+                    <span>Average</span>
+                    <strong id="earningsAvg">$75.00</strong>
+                  </div>
+                  <div class="range-pill">
+                    <span>High</span>
+                    <strong id="earningsHigh">$115.00</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="metric-cards">
+                <div class="metric-card">
+                  <div class="metric-card-header">
+                    <span class="metric-label">Estimated RPM</span>
+                    <span class="rpm-badge">Per 1,000 Views</span>
+                  </div>
+                  <div class="rpm-display" id="rpmDisplay">$0.40 – $1.15</div>
+                  <p class="rpm-subtext" id="rpmAvgText">Typical midpoint for this setup: <strong>$0.75 RPM</strong></p>
+                </div>
+
+                <div class="metric-card">
+                  <div class="metric-card-header">
+                    <span class="metric-label">Projected Monthly Earnings</span>
+                    <span class="field-hint">Based on average RPM</span>
+                  </div>
+                  <div class="monthly-grid">
+                    <div class="monthly-item">
+                      <span>10 videos/mo</span>
+                      <strong id="monthly10">$750</strong>
+                    </div>
+                    <div class="monthly-item">
+                      <span>20 videos/mo</span>
+                      <strong id="monthly20">$1,500</strong>
+                    </div>
+                    <div class="monthly-item">
+                      <span>30 videos/mo</span>
+                      <strong id="monthly30">$2,250</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <p class="calc-note">
+                Estimates reflect direct Creator Rewards Program RPM payouts only. Brand sponsorships, TikTok Shop affiliate commissions, and LIVE gifts are not included.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Section 1: USA Payout Breakdown -->
+    <article id="usa-payouts" class="content-section">
+      <div class="container">
+        <div class="content-card">
+          <h2>How Much Does TikTok Pay Per 1000 Views in the USA?</h2>
+          <p>
+            If you have seen wildly conflicting numbers online—some creators claiming $0.03 per 1,000 views while others post screenshots of $1.20—both numbers come from two completely different payout systems. Understanding which program applies to your account is the first step to reading any <strong>TikTok money calculator</strong> accurately.
+          </p>
+          <p>
+            TikTok retired its original <strong>Creator Fund</strong> in late 2023. That older pool paid a flat $0.02 to $0.04 per 1,000 views regardless of video length. It was replaced by the <strong>TikTok Creator Rewards Program</strong> (originally launched as the Creativity Program Beta), which shifts payouts strictly to original videos longer than 60 seconds. For US-based audiences, Creator Rewards RPMs generally land between <strong>$0.40 and $1.15 per 1,000 qualified views</strong>, with commercial niches like finance and B2B software occasionally reaching $1.40 to $1.80.
+          </p>
+
+          <div class="factor-grid">
+            <div class="factor-box">
+              <h3>Qualified Views vs. Total Views</h3>
+              <p>
+                TikTok does not pay on every single view shown on your public counter. A view only qualifies if it is unique, organic, originates from the For You feed, and lasts at least 5 seconds. On a typical 75-second video, expect roughly 50% to 70% of total views to count as qualified.
+              </p>
+            </div>
+            <div class="factor-box">
+              <h3>Audience Location Drives RPM</h3>
+              <p>
+                Your payout rate depends on where your <em>viewers</em> live, not where you upload from. Advertisers bid significantly more to reach buyers in the USA, UK, Canada, and Australia. If a US creator goes viral in lower ad-spend regions, their blended RPM can drop below $0.25 overnight.
+              </p>
+            </div>
+            <div class="factor-box">
+              <h3>Watch Time &amp; Completion Rate</h3>
+              <p>
+                Two videos with 500,000 US views can earn very different payouts. TikTok rewards videos that hold viewers past the 30-second mark and finish with a high full-video watch percentage, along with strong search value and genuine comments.
+              </p>
+            </div>
+            <div class="factor-box">
+              <h3>Originality &amp; Eligibility Rules</h3>
+              <p>
+                To qualify for RPM payouts, you need 10,000 followers, 100,000 views in the last 30 days, and an account in good standing. Clips flagged as unoriginal, stitched without substantial commentary, or boosted via TikTok Promote are excluded from rewards.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Editorial Section 2: Comparison Table -->
+    <section id="rpm-table" class="content-section">
+      <div class="container">
+        <div class="content-card">
+          <h2>Estimated TikTok RPM Rates by Country and Niche</h2>
+          <p>
+            Advertiser demand varies sharply across Tier-1 countries and content categories. The benchmarks below reflect typical Creator Rewards Program ranges per 1,000 qualified views for established accounts with strong viewer retention.
+          </p>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Audience Country</th>
+                  <th>Baseline RPM (Lifestyle)</th>
+                  <th>Finance / Business</th>
+                  <th>Tech / Software</th>
+                  <th>Entertainment / Comedy</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="country-cell">United States (USA)</td>
+                  <td class="rpm-highlight">$0.40 – $1.15</td>
+                  <td>$0.56 – $1.61</td>
+                  <td>$0.50 – $1.44</td>
+                  <td>$0.32 – $0.92</td>
+                </tr>
+                <tr>
+                  <td class="country-cell">Australia</td>
+                  <td class="rpm-highlight">$0.38 – $1.00</td>
+                  <td>$0.53 – $1.40</td>
+                  <td>$0.48 – $1.25</td>
+                  <td>$0.30 – $0.80</td>
+                </tr>
+                <tr>
+                  <td class="country-cell">United Kingdom (UK)</td>
+                  <td class="rpm-highlight">$0.35 – $0.95</td>
+                  <td>$0.49 – $1.33</td>
+                  <td>$0.44 – $1.19</td>
+                  <td>$0.28 – $0.76</td>
+                </tr>
+                <tr>
+                  <td class="country-cell">Canada</td>
+                  <td class="rpm-highlight">$0.35 – $0.90</td>
+                  <td>$0.49 – $1.26</td>
+                  <td>$0.44 – $1.13</td>
+                  <td>$0.28 – $0.72</td>
+                </tr>
+                <tr>
+                  <td class="country-cell">Germany</td>
+                  <td class="rpm-highlight">$0.32 – $0.85</td>
+                  <td>$0.45 – $1.19</td>
+                  <td>$0.40 – $1.06</td>
+                  <td>$0.26 – $0.68</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="calc-note">
+            Note: RPMs fluctuate seasonally. Q4 (October through December) consistently produces the highest RPMs due to holiday retail ad spend, while January and February typically dip by 15% to 30%.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Section 3: Actionable Tips -->
+    <section id="increase-rpm" class="content-section">
+      <div class="container">
+        <div class="content-card">
+          <h2>How to Increase Your TikTok RPM</h2>
+          <p>
+            Chasing raw views with 12-second clips will not pay the bills under Creator Rewards. Creators who consistently earn $0.80+ RPM focus on retention, search intent, and Tier-1 audience targeting.
+          </p>
+
+          <ol class="tips-list">
+            <li>
+              <span class="tip-num">1</span>
+              <div class="tip-body">
+                <strong>Aim for 65 to 110 Seconds With Tight Pacing</strong>
+                <p>Videos must pass 60 seconds to qualify, but stretching a 30-second point into three minutes kills completion rate. Structure tight 75-second stories with a clear visual hook in the first 3 seconds.</p>
+              </div>
+            </li>
+            <li>
+              <span class="tip-num">2</span>
+              <div class="tip-body">
+                <strong>Optimize Spoken Scripts for TikTok Search</strong>
+                <p>TikTok awards additional RPM weight to high-search-value content. Say your primary topic clearly in the first sentence, include it in on-screen text, and answer a specific question viewers actually search for.</p>
+              </div>
+            </li>
+            <li>
+              <span class="tip-num">3</span>
+              <div class="tip-body">
+                <strong>Anchor Topics to US and Tier-1 Buyer Intent</strong>
+                <p>Use US-specific pricing, local references, and English captions to keep your distribution weighted toward high-CPM regions rather than broad non-verbal trends that travel globally at lower ad rates.</p>
+              </div>
+            </li>
+            <li>
+              <span class="tip-num">4</span>
+              <div class="tip-body">
+                <strong>Eliminate Reused Footage and Watermarks</strong>
+                <p>Compilation edits, unedited podcast clips, and videos carrying external platform watermarks regularly get disqualified from rewards. Shoot native 1080p vertical footage with clean audio.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="content-section">
+      <div class="container">
+        <div class="content-card">
+          <h2>Frequently Asked Questions</h2>
+          <p>
+            Straight answers on TikTok Creator Rewards eligibility, qualified views, and how to use this <strong>how much does TikTok pay per 1000 views calculator USA</strong> edition.
+          </p>
+
+          <div class="faq-list">
+            <details open>
+              <summary>How much does TikTok pay per 1,000 views in the USA?</summary>
+              <div class="faq-answer">
+                Under the TikTok Creator Rewards Program, US creators typically earn between <strong>$0.40 and $1.15 per 1,000 qualified views</strong>. High-value niches such as personal finance, business, and software can occasionally exceed $1.50 RPM, while broad comedy or viral clips often sit closer to $0.35 to $0.60.
+              </div>
+            </details>
+
+            <details>
+              <summary>What counts as a qualified view on TikTok?</summary>
+              <div class="faq-answer">
+                A qualified view is a unique, organic view from the For You feed where the viewer watches your original video (which must be over 60 seconds long) for at least 5 seconds. Views from paid promotions, your profile grid, repeat loops, or accounts flagged as bots do not earn RPM payouts.
+              </div>
+            </details>
+
+            <details>
+              <summary>How much does TikTok pay for 1 million views?</summary>
+              <div class="faq-answer">
+                For 1 million qualified views from a primarily US audience, a creator in the Creator Rewards Program typically makes between <strong>$400 and $1,150</strong>, with most lifestyle and educational accounts averaging around $750. Keep in mind that not every total view on a video qualifies—usually 50% to 75% of total views meet the 5-second For You feed requirement.
+              </div>
+            </details>
+
+            <details>
+              <summary>Why is my TikTok RPM lower than the US average?</summary>
+              <div class="faq-answer">
+                The most common cause of a low RPM is audience geography. Even if you live in the United States, if 60% of your viewers are located in lower ad-spend regions, your blended RPM will drop. Short average watch time, low completion rates, and recycled clips also reduce your effective payout rate.
+              </div>
+            </details>
+
+            <details>
+              <summary>Do I need 10,000 followers to make money with TikTok views?</summary>
+              <div class="faq-answer">
+                Yes. To join the TikTok Creator Rewards Program and earn RPM from views, you must be at least 18 years old, live in an eligible country (such as the US or UK), have at least 10,000 followers, and accumulate at least 100,000 video views in the past 30 days.
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="disclaimer">
+        <strong>Earnings Disclaimer:</strong> This TikTok money calculator provides independent estimates for educational and planning purposes only. Actual Creator Rewards Program payouts vary based on TikTok's proprietary RPM formula, seasonal advertiser demand, qualified view ratios, watch time, and account standing. CreatorPay Metrics is not affiliated with, endorsed by, or sponsored by TikTok or ByteDance Ltd.
+      </p>
+      <p class="copyright">&copy; 2026 CreatorPay Metrics. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // Base RPM rates (USD per 1,000 qualified views) for Lifestyle baseline
+      const COUNTRY_DATA = {
+        usa:       { label: 'USA',            low: 0.40, avg: 0.75, high: 1.15 },
+        uk:        { label: 'UK',             low: 0.35, avg: 0.65, high: 0.95 },
+        canada:    { label: 'Canada',         low: 0.35, avg: 0.62, high: 0.90 },
+        australia: { label: 'Australia',      low: 0.38, avg: 0.68, high: 1.00 },
+        tier1:     { label: 'Tier-1 Average', low: 0.37, avg: 0.68, high: 1.00 },
+        global:    { label: 'Global',         low: 0.15, avg: 0.35, high: 0.60 }
+      };
+
+      // Niche multipliers applied to base country RPM
+      const NICHE_DATA = {
+        lifestyle:     { label: 'Lifestyle',              mult: 1.00 },
+        finance:       { label: 'Finance / Business',     mult: 1.40 },
+        tech:          { label: 'Tech / Software',        mult: 1.25 },
+        entertainment: { label: 'Entertainment / Comedy', mult: 0.80 }
+      };
+
+      const DEFAULTS = {
+        views: 100000,
+        country: 'usa',
+        niche: 'lifestyle'
+      };
+
+      // Logarithmic slider bounds: 1,000 (10^3) to 10,000,000 (10^7)
+      const MIN_LOG = 3;
+      const MAX_LOG = 7;
+
+      // DOM Elements
+      const viewsInput = document.getElementById('viewsInput');
+      const viewsSlider = document.getElementById('viewsSlider');
+      const viewsFormatted = document.getElementById('viewsFormatted');
+      const countrySelect = document.getElementById('countrySelect');
+      const nicheSelect = document.getElementById('nicheSelect');
+      const presetBtns = document.querySelectorAll('.preset-btn');
+      const copyBtn = document.getElementById('copyBtn');
+      const resetBtn = document.getElementById('resetBtn');
+
+      const activeContext = document.getElementById('activeContext');
+      const earningsRange = document.getElementById('earningsRange');
+      const earningsLow = document.getElementById('earningsLow');
+      const earningsAvg = document.getElementById('earningsAvg');
+      const earningsHigh = document.getElementById('earningsHigh');
+      const rpmDisplay = document.getElementById('rpmDisplay');
+      const rpmAvgText = document.getElementById('rpmAvgText');
+      const monthly10 = document.getElementById('monthly10');
+      const monthly20 = document.getElementById('monthly20');
+      const monthly30 = document.getElementById('monthly30');
+
+      const currencyFull = new Intl.NumberFormat('en-US', {
+        style: 'currency',
+        currency: 'USD',
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+      });
+
+      const currencyWhole = new Intl.NumberFormat('en-US', {
+        style: 'currency',
+        currency: 'USD',
+        minimumFractionDigits: 0,
+        maximumFractionDigits: 0
+      });
+
+      const numberFmt = new Intl.NumberFormat('en-US');
+
+      function formatMoney(amount) {
+        return amount >= 1000 ? currencyWhole.format(amount) : currencyFull.format(amount);
+      }
+
+      function sliderToViews(sliderVal) {
+        const ratio = sliderVal / 1000;
+        const raw = Math.pow(10, MIN_LOG + ratio * (MAX_LOG - MIN_LOG));
+        if (raw < 10000) return Math.round(raw / 500) * 500;
+        if (raw < 100000) return Math.round(raw / 1000) * 1000;
+        if (raw < 1000000) return Math.round(raw / 10000) * 10000;
+        return Math.round(raw / 50000) * 50000;
+      }
+
+      function viewsToSlider(views) {
+        const clamped = Math.min(Math.max(views, Math.pow(10, MIN_LOG)), Math.pow(10, MAX_LOG));
+        const logVal = Math.log10(clamped);
+        return Math.round(((logVal - MIN_LOG) / (MAX_LOG - MIN_LOG)) * 1000);
+      }
+
+      function updateSliderTrack() {
+        const pct = (viewsSlider.value / 1000) * 100;
+        viewsSlider.style.background = `linear-gradient(90deg, #161823 0%, #FE2C55 ${pct}%, #E2E5EC ${pct}%, #E2E5EC 100%)`;
+      }
+
+      function syncPresetButtons(views) {
+        presetBtns.forEach(function (btn) {
+          const presetVal = parseInt(btn.getAttribute('data-views'), 10);
+          btn.classList.toggle('active', presetVal === views);
+        });
+      }
+
+      let lastSummaryText = '';
+
+      function calculate() {
+        let views = parseInt(viewsInput.value, 10);
+        if (isNaN(views) || views < 0) views = 0;
+
+        const country = COUNTRY_DATA[countrySelect.value] || COUNTRY_DATA.usa;
+        const niche = NICHE_DATA[nicheSelect.value] || NICHE_DATA.lifestyle;
+
+        const rpmLow = country.low * niche.mult;
+        const rpmAvg = country.avg * niche.mult;
+        const rpmHigh = country.high * niche.mult;
+
+        const lowPay = (views / 1000) * rpmLow;
+        const avgPay = (views / 1000) * rpmAvg;
+        const highPay = (views / 1000) * rpmHigh;
+
+        viewsFormatted.textContent = numberFmt.format(views) + ' views';
+        activeContext.textContent = country.label + ' \u00B7 ' + niche.label;
+
+        earningsRange.textContent = formatMoney(lowPay) + ' \u2013 ' + formatMoney(highPay);
+        earningsLow.textContent = formatMoney(lowPay);
+        earningsAvg.textContent = formatMoney(avgPay);
+        earningsHigh.textContent = formatMoney(highPay);
+
+        rpmDisplay.textContent = currencyFull.format(rpmLow) + ' \u2013 ' + currencyFull.format(rpmHigh);
+        rpmAvgText.innerHTML = 'Typical midpoint for this setup: <strong>' + currencyFull.format(rpmAvg) + ' RPM</strong>';
+
+        monthly10.textContent = formatMoney(avgPay * 10);
+        monthly20.textContent = formatMoney(avgPay * 20);
+        monthly30.textContent = formatMoney(avgPay * 30);
+
+        syncPresetButtons(views);
+        updateSliderTrack();
+
+        lastSummaryText =
+          'TikTok Money Calculator Estimate (' + country.label + ' | ' + niche.label + ')\n' +
+          'Qualified Views: ' + numberFmt.format(views) + '\n' +
+          'Estimated RPM: ' + currencyFull.format(rpmLow) + ' - ' + currencyFull.format(rpmHigh) + ' (Avg: ' + currencyFull.format(rpmAvg) + ')\n' +
+          'Estimated Video Payout: ' + formatMoney(lowPay) + ' - ' + formatMoney(highPay) + ' (Avg: ' + formatMoney(avgPay) + ')\n' +
+          'Projected Monthly (Avg): 10 vids = ' + formatMoney(avgPay * 10) + ' | 20 vids = ' + formatMoney(avgPay * 20) + ' | 30 vids = ' + formatMoney(avgPay * 30);
+      }
+
+      // Event Listeners
+      viewsInput.addEventListener('input', function () {
+        const val = parseInt(viewsInput.value, 10);
+        if (!isNaN(val) && val > 0) {
+          viewsSlider.value = viewsToSlider(val);
+        }
+        calculate();
+      });
+
+      viewsSlider.addEventListener('input', function () {
+        const mappedViews = sliderToViews(parseInt(viewsSlider.value, 10));
+        viewsInput.value = mappedViews;
+        calculate();
+      });
+
+      countrySelect.addEventListener('change', calculate);
+      nicheSelect.addEventListener('change', calculate);
+
+      presetBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const targetViews = parseInt(btn.getAttribute('data-views'), 10);
+          viewsInput.value = targetViews;
+          viewsSlider.value = viewsToSlider(targetViews);
+          calculate();
+        });
+      });
+
+      resetBtn.addEventListener('click', function () {
+        viewsInput.value = DEFAULTS.views;
+        viewsSlider.value = viewsToSlider(DEFAULTS.views);
+        countrySelect.value = DEFAULTS.country;
+        nicheSelect.value = DEFAULTS.niche;
+        calculate();
+      });
+
+      copyBtn.addEventListener('click', function () {
+        if (!lastSummaryText) return;
+        const originalText = 'Copy Estimate';
+
+        function showCopied() {
+          copyBtn.textContent = 'Copied to Clipboard';
+          setTimeout(function () {
+            copyBtn.textContent = originalText;
+          }, 1800);
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(lastSummaryText).then(showCopied).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
+
+        function fallbackCopy() {
+          const temp = document.createElement('textarea');
+          temp.value = lastSummaryText;
+          temp.setAttribute('readonly', '');
+          temp.style.position = 'absolute';
+          temp.style.left = '-9999px';
+          document.body.appendChild(temp);
+          temp.select();
+          try {
+            document.execCommand('copy');
+            showCopied();
+          } catch (e) {
+            copyBtn.textContent = 'Copy Failed';
+            setTimeout(function () {
+              copyBtn.textContent = originalText;
+            }, 1800);
+          }
+          document.body.removeChild(temp);
+        }
+      });
+
+      // Initialize
+      viewsSlider.value = viewsToSlider(DEFAULTS.views);
+      calculate();
+    })();
+  </script>
+</body>
+</html>
